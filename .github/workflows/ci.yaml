@@ -98,7 +98,7 @@ jobs:
         if: ${{ matrix.from-config }}
 
       # Scarb from asdf
-      - uses: asdf-vm/actions/setup@v4.0.1
+      - uses: asdf-vm/actions/setup@v3
         if: ${{ matrix.from-asdf-local }}
       - run: |
           asdf plugin add scarb
