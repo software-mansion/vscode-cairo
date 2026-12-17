@@ -13,8 +13,7 @@ _report them_.
    own [security policy](https://github.com/starkware-libs/cairo/security/policy).
 2. If you found a vulnerability in **Cairo Language Server**, please consult its
    own [security policy](https://github.com/software-mansion/cairols/security/policy).
-3. Use the GitHub Security site for reporting vulnerabilities. You can report
-   one [here](https://github.com/software-mansion/vscode-cairo/security/advisories/new).
+3. Report vulnerabilities by email to [security@swmansion.com](mailto:security@swmansion.com).
 4. Please **do not disclose the vulnerability publicly** until a fix is released!
 5. Once we have either a) published a fix or b) declined to address the vulnerability for whatever
    reason, you are free to publicly disclose it.
